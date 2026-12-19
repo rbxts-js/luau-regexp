@@ -1,6 +1,6 @@
 {
 	"name": "@rbxts-js/luau-regexp",
-	"version": "0.2.2-ts.1",
+	"version": "0.3.0-ts.1",
 	"repository": "rbxts-js/luau-regexp",
 	"license": "MIT",
 	"main": "src/init.lua",
